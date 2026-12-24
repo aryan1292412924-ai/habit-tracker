@@ -58,3 +58,14 @@ This is a frontend-only project. User accounts and habits are managed using Reac
 ## Author
 
 Aryan Pawar
+
+## Screenshots
+
+### Login Page
+![Login Page](screenshots/login.png)
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Habits Page
+![Habits Page](screenshots/habits.png)
